@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
+  "name": "搜歌词找歌",
+  "version": "0.1.0",
+  "description": "输入记得的歌词片段反查是哪首歌，搜索本地曲库已有歌词（主歌词/翻译/罗马音/逐字），结果高亮命中片段并可点击播放。索引缓存浏览器本地。",
+  "author": "514475844",
+  "homepage": "https://github.com/514475844/songloft-plugin-lyric-finder",
+  "license": "Apache-2.0",
+  "icon": "icon.svg",
+  "entryPath": "lyric-finder",
+  "main": "main.js",
+  "minHostVersion": "1.3.0",
+  "renderEngine": "webview",
+  "permissions": [
+    "songs.read"
+  ],
+  "staticHash": false,
+  "publicPaths": [
+    "static/"
+  ],
+  "updateUrl": "https://raw.githubusercontent.com/514475844/songloft-plugin-lyric-finder/main/plugin.json",
+  "download_url": "https://github.com/514475844/songloft-plugin-lyric-finder/releases/download/v0.1.0/lyric-finder.jsplugin.zip",
+  "entryHash": "46439240d0acc8833114a03058b9181f8d5a84f4dd3af0c11c9d9adde5cc28a8",
+  "zipHash": "e8dea5d3484ba536bfce73b6f7465f543451b54502b562c94f53926b4ac35a5d"
+}
